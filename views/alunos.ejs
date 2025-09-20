@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Alunos</h1>
+    <table class="table">
+        <thead>
+            <tr>
+                <th scope = "col">ID</th>
+                <th scope = "col">Nome</th>
+                <th scope = "col">Data de nascimento</th>
+                <th scope = "col">Faixa</th>
+                <th scope = "col">Turma</th>
+            </tr>
+        </thead>
+        <tbody>
+            <% alunos.forEach(aluno => { %>
+                <tr>
+                    <td scope ="col">
+                        <%= aluno.id %>
+                    </td>
+                    <td scope ="col">
+                        <%= aluno.nome %>
+                    </td>
+                    <td scope ="col">
+                        <%= aluno.data_nascimento %>
+                    </td>
+                    <td scope ="col">
+                        <%= aluno.faixa %>
+                    </td>
+                    <td scope ="col">
+                        (turma)
+                    </td>
+                </tr>
+         <%   })  %>
+        </tbody>
+    </table>
+    
+</body>
+</html> 
